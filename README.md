@@ -4,7 +4,7 @@ Moving a UR10e robot in simulation with my hand, using a normal webcam and ROS 2
 
 ## 1. Idea
 
-![idea sketch](docs/idea_sketch.jpg)
+<p align="center"><img src="docs/idea_sketch.jpg" alt="idea sketch" width="50%"></p>
 
 Hand 1: when my palm is open and I move it left, right, up or down, the TCP of the robot follows it in the XY plane.
 
@@ -14,7 +14,7 @@ If my hand leaves the camera image, the robot stays where it is. When the hand c
 
 ### How it works
 
-![system architecture](docs/architecture.jpg)
+<p align="center"><img src="docs/architecture.jpg" alt="system architecture" width="50%"></p>
 
 WSL2 cannot open the webcam, so a small script on Windows reads it and streams the images over HTTP. Everything else runs in ROS 2 Humble inside a Docker container.
 
@@ -27,8 +27,8 @@ WSL2 cannot open the webcam, so a small script on Windows reads it and streams t
 
 <!-- Put the video here. Easiest way: edit this file on github.com and drag the .mp4 into the editor. GitHub uploads it and pastes a link that plays as a video. -->
 
-<img width="400" height="240" alt="01" src="https://github.com/user-attachments/assets/ee4a8497-870a-470a-8eb2-f25bb5250f01" />
-<img width="400" height="240" alt="02" src="https://github.com/user-attachments/assets/fa55cb86-1875-422c-b853-0ab1a5bb8092" />
+<img width="800" height="480" alt="01" src="https://github.com/user-attachments/assets/ee4a8497-870a-470a-8eb2-f25bb5250f01" />
+<img width="800" height="480" alt="02" src="https://github.com/user-attachments/assets/fa55cb86-1875-422c-b853-0ab1a5bb8092" />
 
 
 ## 3. How to use it
