@@ -4,7 +4,7 @@ I built this project with help from an AI assistant (Claude). These are the ques
 
 ## Setup
 
-**How do I open my teacher's container again?**
+**How do I open other's container again?**
 Docker is not installed on Windows. It runs inside WSL2 Ubuntu, so `docker ps -a` has to be run there. To work in a container, start it with `docker start <name>`, then in VS Code use "Dev Containers: Attach to Running Container".
 
 **Are the files in the container local, or can other people see them?**
@@ -13,7 +13,7 @@ They are local. The teacher's image is public on Docker Hub, but my changes stay
 **Where do my files actually live?**
 There are three layers: Windows → WSL Ubuntu → Docker container. My workspace `~/palm_ws` is in WSL, and the container shares the same home folder. To check which side a terminal is on: `[ -f /.dockerenv ] && echo container`.
 
-**Can my new workspace use the ROS environment in the teacher's container?**
+**Can my new workspace use the ROS environment in other's container?**
 Yes, because the folder is shared. But I build only inside the container (ROS 2 Humble). WSL has Jazzy, and mixing the two breaks the build.
 
 **Can I push to GitHub from inside the container?**
