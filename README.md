@@ -63,15 +63,7 @@ The first time `palm_detector` runs, it downloads the MediaPipe hand model (a fe
 
 ### Build
 
-Clone this repo into your home folder:
-
-```bash
-cd ~
-git clone https://github.com/jianizhang-33/palm_ur_teleop.git palm_ws
-cd palm_ws
-colcon build --symlink-install
-source install/setup.bash
-```
+Clone this repo into your home folder
 
 ### Run
 
