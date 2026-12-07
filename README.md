@@ -26,10 +26,12 @@ WSL2 cannot open the webcam, so a small script on Windows reads it and streams t
 ## 2. Simulation
 
 <!-- Put the video here. Easiest way: edit this file on github.com and drag the .mp4 into the editor. GitHub uploads it and pastes a link that plays as a video. -->
-
+https://github.com/user-attachments/assets/f10882ec-7422-4a29-b055-a0a7a0ca147c
 <img width="800" height="480" alt="01" src="https://github.com/user-attachments/assets/ee4a8497-870a-470a-8eb2-f25bb5250f01" />
-<img width="800" height="480" alt="02" src="https://github.com/user-attachments/assets/fa55cb86-1875-422c-b853-0ab1a5bb8092" />
 
+
+<img width="800" height="480" alt="02" src="https://github.com/user-attachments/assets/fa55cb86-1875-422c-b853-0ab1a5bb8092" />
+https://github.com/user-attachments/assets/96a834da-5ffd-4e72-9d2e-cb0be9f48b8b
 
 ## 3. How to use it
 
